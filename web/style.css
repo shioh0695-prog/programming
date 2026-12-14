@@ -49,3 +49,13 @@ ul{
     width: calc(50% - 6px);
     box-sizing: border-box;
 }
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
