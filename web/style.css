@@ -1,6 +1,9 @@
 body {
     background-color: #f5f0fa;
     font-family: sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
 }
 
 h1 {
@@ -9,4 +12,16 @@ h1 {
 
 h2 {
     color: darkslateblue;
+}
+
+li {
+    background-color: white;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    list-style: none;
+}
+
+ul{
+    padding: 0;
 }
