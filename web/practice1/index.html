@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>カフェのLP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+         <p class="site-name">cafe SHIOH</p>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#menu">メニュー</a></li>
+                <li><a href="#access">アクセス</a></li>
+                <li><a href="#reserve">予約</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>ほっとする一杯を、毎日に。</h1>
+        <p>自家焙煎のコーヒーと、手作りケーキのお店です。</p>
+        
+        <p>
+            <a href="#reserve" class="button">予約する</a>
+        </p>
+
+        <section id="menu">
+            <h2>おすすめメニュー</h2>
+            <ul class="card-list">
+              <li class="card">ブレンドコーヒー　500円</li>
+              <li class="card">チーズケーキ　450円</li>
+              <li class="card">カフェラテ　550円</li>
+            </ul>
+        </section>
+
+        <section id="access">
+            <h2>お店までのアクセス</h2>
+        </section>
+        
+
+        <section id="reserve">
+            <h2>予約</h2>
+            <form>
+                <p>
+                    <label for="name">お名前</label><br>
+                    <input type="text" id="name" name="name">
+                </p>
+                <p>
+                    <label for="message">来店予定のお時間</label><br>
+                    <textarea id="message" name="message" rows="2"></textarea>
+                </p>
+                <p>
+                    <button type="submit" class="button">送信する</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+     <footer>
+        <p>© 2026 cafe SHIOH</p>
+    </footer>
+</body>
+</html>
