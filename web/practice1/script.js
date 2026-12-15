@@ -88,3 +88,19 @@ reserveForm.addEventListener("submit", function(event) {
         formMessage.textContent = nameInput.value + "さん、予約を受け付けました";
     }
 });
+
+
+const fadeElements = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+        }
+    });
+});
+
+fadeElements.forEach(function (element) {
+    observer.observe(element);
+});
+

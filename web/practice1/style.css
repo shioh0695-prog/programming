@@ -139,3 +139,17 @@ button {
     }
 }
 
+.fade-in {
+    opacity: o;
+    transform: translateY(40px);
+    transition: opacity 0.6s, transform 0.6s;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+section {
+    padding: 60px 0;
+}
