@@ -56,3 +56,13 @@ console.log(guideMessage(0));
 
 const seatMessage = document.querySelector("#seat-message");
 seatMessage.textContent = guideMessage(seats) + "（残り" + seats + "席）";
+
+
+const reserveButton = document.querySelector("#reserve-button");
+
+reserveButton.addEventListener("click", function() {
+    if (seats > 0) {
+        seats = seats - 1;
+    }
+    seatMessage.textContent = guideMessage(seats) + "（残り" + seats + "席）";
+});
