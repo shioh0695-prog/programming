@@ -20,3 +20,18 @@ const latte = 550;
 
 console.log(order);
 console.log("合計は" + (coffee * 2 + latte * 1) + "円です")
+
+
+const menu = ["ブレンドコーヒー", "チーズケーキ", "カフェラテ"];
+
+for (let i=0; i < menu.length; i++) {
+    console.log((i+1) + "番: " + menu[i]);
+}
+
+const cost = [500,450,550];
+let sum = 0;
+
+for (let i=0; i < cost.length; i++) {
+    sum = sum + cost[i]
+}
+    console.log("全メニューの合計は" + sum + "円です");
