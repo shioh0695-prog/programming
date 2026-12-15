@@ -74,3 +74,17 @@ menuButton.addEventListener("click", function () {
     navList.classList.toggle("open");
 });
 
+
+const reserveForm = document.querySelector("#reserve-form");
+const nameInput = document.querySelector("#name");
+const formMessage = document.querySelector("#form-message");
+
+reserveForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (nameInput.value === "") {
+        formMessage.textContent = "お名前を入力してください";
+    } else {
+        formMessage.textContent = nameInput.value + "さん、予約を受け付けました";
+    }
+});

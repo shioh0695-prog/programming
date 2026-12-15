@@ -46,19 +46,14 @@
 
         <section id="reserve">
             <h2>予約</h2>
-            <form>
-                <p>
-                    <label for="name">お名前</label><br>
-                    <input type="text" id="name" name="name">
-                </p>
-                <p>
-                    <label for="message">来店予定のお時間</label><br>
-                    <textarea id="message" name="message" rows="2"></textarea>
-                </p>
-                <p>
-                    <button type="submit" class="button">送信する</button>
-                </p>
+            <form id="reserve-form">
+                <label for="name">お名前</label>
+                <input id="name" type="text">
+                <label for="message">来店予定のお時間</label>
+                <textarea id="message" name="message" rows="2"></textarea>
+                <button type="submit" class="button">送信する</button>
             </form>
+            <p id="form-message"></p>
         </section>
     </main>
 
