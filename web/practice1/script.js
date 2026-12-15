@@ -53,3 +53,6 @@ function guideMessage(seats) {
 
 console.log(guideMessage(10));
 console.log(guideMessage(0));
+
+const seatMessage = document.querySelector("#seat-message");
+seatMessage.textContent = guideMessage(seats) + "（残り" + seats + "席）";
