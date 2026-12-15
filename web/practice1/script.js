@@ -66,3 +66,11 @@ reserveButton.addEventListener("click", function() {
     }
     seatMessage.textContent = guideMessage(seats) + "（残り" + seats + "席）";
 });
+
+const menuButton = document.querySelector("#menu-button");
+const navList = document.querySelector("#nav-list");
+
+menuButton.addEventListener("click", function () {
+    navList.classList.toggle("open");
+});
+

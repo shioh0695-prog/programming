@@ -107,7 +107,29 @@ button {
     font-size: 16px;
 }
 
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
 @media (max-width: 600px) {
+    .menu-button {
+        display: block;
+    }
+
+    .nav-list {
+        display: none;
+        flex-direction: column;
+    }
+
+    .nav-list.open {
+        display: flex;
+    }
+
     .card {
         width: 100%;
     }
@@ -116,3 +138,4 @@ button {
         font-size: 24px;
     }
 }
+
