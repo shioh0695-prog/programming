@@ -35,3 +35,21 @@ for (let i=0; i < cost.length; i++) {
     sum = sum + cost[i]
 }
     console.log("全メニューの合計は" + sum + "円です");
+
+function totalprice(price, count) {
+    return price * count;
+}
+
+console .log("コーヒー2杯は" + totalprice(500,2) + "円です");
+console.log("ラテ３杯は" + totalprice(550,3) + "円です");
+
+function guideMessage(seats) {
+    if (seats > 0) {
+        return "ご案内できます";
+    } else {
+        return "満席です";
+    }
+}
+
+console.log(guideMessage(10));
+console.log(guideMessage(0));
