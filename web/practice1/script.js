@@ -104,3 +104,19 @@ fadeElements.forEach(function (element) {
     observer.observe(element);
 });
 
+
+const filterButtons = document.querySelectorAll(".filter-button");
+const menuItems = document.querySelectorAll(".menu-item");
+
+for (let i = 0; i < filterButtons.length; i++) {
+    filterButtons[i].addEventListener("click", function () {
+        const filter = filterButtons[i].dataset.filter;
+        for (let j = 0; j < menuItems.length; j++) {
+            if (filter === "all" || menuItems[j].dataset.category === filter) {
+                menuItems[j].style.display = "";
+            } else {
+            menuItems[j].style.display = "none";
+            }
+        }
+    });
+}
