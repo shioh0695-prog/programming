@@ -1,0 +1,27 @@
+body {
+    background-color: #ffffff;
+    font-family: Inter;
+    max-width: 1460px;
+    margin: 0 auto;
+    padding: 190px 119px;
+}
+
+h1 {
+    color: #000000;
+    font-size: 64px;
+    font-weight: 400;
+}
+
+.button {
+    display: inline-block;
+    background-color: #522504;
+    color: white;
+    width: 550px;
+    height: 150px;
+    border-radius: 0px;
+    text-decoration: none;
+    text-align: center;
+    line-height: 150px;
+    font-size: 64px;
+    font-weight: 400;
+}
