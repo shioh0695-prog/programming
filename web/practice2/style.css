@@ -25,3 +25,33 @@ h1 {
     font-size: 64px;
     font-weight: 400;
 }
+
+img {
+    width: 323px;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 113px 36px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .button {
+        width: 100%;
+        max-width: 550px; 
+        font-size: 20px;
+        height: 56px;
+        line-height: 56px;
+    }
+    
+    img {
+        max-width: 100%;
+    }
+
+}
